@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galaxy Telecom | Login</title>
+
+    <link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header class="header">
+        
+
+        <div class="container nav">
+
+            <a href="GALAXY_HOME.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-satellite-dish"></i>
+                </span>
+
+                <span>Galaxy<span>Telecom</span></span>
+            </a>
+
+            <nav class="navbar">
+                <a href="GALAXY_HOME.html">Home</a>
+                <a href="GALAXY_ABOUT.html">About</a>
+                <a href="GALAXY_SERVICE.html">Services</a>
+                <a href="GALAXY_PLANE.html">Plans</a>
+                <a href="GALAXY_FEATURE.html">Features</a>
+                <a href="GALAXY_COVERAGE.html">Coverage</a>
+                <a href="GALAXY_CONTACT.html">Contact</a>
+            </nav>
+
+            <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- Login Section -->
+
+    <section class="login-section">
+
+        <div class="login-box">
+
+            <div class="login-logo">
+                <i class="fa-solid fa-satellite-dish"></i>
+                <h2>Galaxy Telecom Login</h2>
+                <p>Enter your details to continue.</p>
+            </div>
+
+            <form id="galaxyContactForm">
+
+                <div class="input-group">
+                    <label for="fullName">Name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="Enter your name" minlength="3" autocomplete="name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="phoneNumber">Number</label>
+                    <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your mobile number" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" autocomplete="tel" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Enter subject" minlength="3" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email address (example@email.com)" autocomplete="email" required>
+                </div>
+
+                <button type="submit" class="login-btn">
+                    Submit
+                </button>
+
+                <p id="loginMessage" role="alert"></p>
+
+            </form>
+
+            <div class="login-links">
+                <p>All fields are required before submission.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>&copy; 2026 Galaxy Telecom. All rights reserved.</p>
+
+        <p>First Floor, 27, Opp Jay Ambe Tea Stall, Behind Rajkot Central Bus Stand, Rajkot, Gujarat 360003.</p>
+
+        <p>Call Us: +91 88667 87006</p>
+
+    </footer>
+
+</body>
+</html>
+
+
+

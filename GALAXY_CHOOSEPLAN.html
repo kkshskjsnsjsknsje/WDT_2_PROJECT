@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Telecom | Activate Plan</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script src="script.js"></script>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a href="GALAXY_HOME.html" class="logo">
+      <span class="logo-icon"><i class="fa-solid fa-satellite-dish"></i></span>
+      <span>Galaxy<span>Telecom</span></span>
+    </a>
+    <nav class="navbar">
+      <a href="GALAXY_HOME.html">Home</a>
+      <a href="GALAXY_ABOUT.html">About</a>
+      <a href="GALAXY_SERVICE.html">Services</a>
+      <a href="GALAXY_PLANE.html">Plans</a>
+      <a href="GALAXY_FEATURE.html">Features</a>
+      <a href="GALAXY_COVERAGE.html">Coverage</a>
+      <a href="GALAXY_CONTACT.html">Contact</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main class="section plan-activate-page">
+  <div class="container">
+    <div class="section-heading">
+      <div class="section-label">ACTIVATE YOUR PLAN</div>
+      <h1>Plan <span>Details</span></h1>
+    </div>
+
+    <div class="activate-layout">
+      <aside class="selected-plan-card">
+        <div class="pricing-icon"><i class="fa-solid fa-wifi"></i></div>
+        <span class="plan-modal-label">SELECTED PLAN</span>
+        <h2 id="selectedPlanName">Galaxy Plan</h2>
+        <p id="selectedPlanDescription"></p>
+        <div class="selected-plan-speed" id="selectedPlanSpeed"></div>
+        <div class="plan-modal-total">
+          <span>Starting Price</span>
+          <strong id="selectedPlanPrice">$0</strong>
+        </div>
+      </aside>
+
+      <form id="activatePlanForm" class="activate-plan-form">
+        <h2>Customer & Mobile Details</h2>
+
+        <div class="form-grid">
+          <div class="input-group">
+            <label for="customerName">Full Name</label>
+            <input type="text" id="customerName" name="customerName" minlength="3" placeholder="Enter your name" required>
+          </div>
+          <div class="input-group">
+            <label for="customerMobile">Mobile Number</label>
+            <input type="tel" id="customerMobile" name="customerMobile" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" required>
+          </div>
+          <div class="input-group">
+            <label for="customerEmail">Email Address</label>
+            <input type="email" id="customerEmail" name="customerEmail" placeholder="name@example.com" required>
+          </div>
+          <div class="input-group">
+            <label for="planDuration">Plan Duration</label>
+            <select id="planDuration" name="planDuration" required>
+              <option value="">Select duration</option>
+              <option value="1 Month">1 Month</option>
+              <option value="3 Months">3 Months</option>
+              <option value="6 Months">6 Months</option>
+              <option value="9 Months">9 Months</option>
+              <option value="1 Year">1 Year</option>
+            </select>
+          </div>
+          <div class="input-group form-full">
+            <label for="installationAddress">Installation Address</label>
+            <textarea id="installationAddress" name="installationAddress" rows="3" minlength="10" placeholder="House, street, area and city" required></textarea>
+          </div>
+        </div>
+
+        <h3>Payment Option</h3>
+        <div class="payment-options">
+          <label><input type="radio" name="paymentMethod" value="UPI" checked><span><i class="fa-solid fa-mobile-screen"></i>UPI</span></label>
+          <label><input type="radio" name="paymentMethod" value="Card"><span><i class="fa-solid fa-credit-card"></i>Card</span></label>
+          <label><input type="radio" name="paymentMethod" value="Net Banking"><span><i class="fa-solid fa-building-columns"></i>Net Banking</span></label>
+          <label><input type="radio" name="paymentMethod" value="Cash"><span><i class="fa-solid fa-money-bill"></i>Cash</span></label>
+        </div>
+
+        <button type="submit" class="login-btn activate-submit">Confirm & Continue</button>
+        <p id="activatePlanMessage" role="alert"></p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer><p>&copy; 2026 Galaxy Telecom. All rights reserved.</p></footer>
+</body>
+</html>
